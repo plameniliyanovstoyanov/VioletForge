@@ -1,0 +1,25 @@
+{
+  "name": "rewriteforge-service",
+  "version": "1.0.0",
+  "private": true,
+  "main": "dist/http/server.js",
+  "scripts": {
+    "dev": "ts-node src/http/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/http/server.js",
+    "test": "tsc -p tsconfig.tests.json && jest",
+    "test:ci": "tsc -p tsconfig.tests.json && jest --runInBand"
+  },
+  "dependencies": {
+    "fastify": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/node": "^22.7.4",
+    "jest": "^29.7.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.0"
+  }
+}
+
+
